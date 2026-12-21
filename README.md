@@ -128,18 +128,33 @@ DIVIDE([Cancelled Orders], [Total Orders], 0)
 
 Result: 5.00%
 
-##5. Dashboard Preview
+5. Dashboard Preview
 
-The Power BI dashboard consists of four main pages:
+The Power BI dashboard consists of four interactive pages designed to provide a complete overview of Amazon India sales performance.
 
-1. Overall Sales and Profit Performance
-2. Category and Product Performance
-3. Order Status and Revenue Loss
-4. Payment, Fulfilment and Geographic Performance
+Page 1: Overall Sales and Profit Performance
 
-Dashboard Screenshot
+This page presents the main business KPIs, including Total Sales, Total Profit, Total Orders, Total Units Sold, Average Order Value and Profit Margin.
 
-"Amazon India Sales Dashboard" https://1drv.ms/f/c/042DE320C8F32486/IgA_giOa85rEQb_9jM011fefAXXTnatbUw9pE7eHssMYP6Q?e=4HZbhi
+"Overall Sales and Profit Performance" (https://1drv.ms/i/c/042DE320C8F32486/IQAc0tb3dGdiRq_071yrVvaIAR_S3JPpCGFFFmF3UV6W5_o?e=Ux2H0g)
+
+Page 2: Category and Product Performance
+
+This page analyses sales and profit across different product categories and individual products to identify high-performing and low-performing products.
+
+"Category and Product Performance" (https://1drv.ms/i/c/042DE320C8F32486/IQDmAp0KzNoJSq2-4m18v0INAQPr-X-RLYBv62Gyt0REX-o?e=6c7I0P)
+
+Page 3: Order Status and Revenue Loss
+
+This page provides insights into delivered, shipped, returned and cancelled orders, including return rate and cancellation rate.
+
+"Order Status and Revenue Loss" (https://1drv.ms/i/c/042DE320C8F32486/IQCYdI0ml-c4Q7koYZIkw2xgAUQkSK0imh7JJs-b_HsRKto?e=IXU7UA)
+
+Page 4: Payment, Fulfilment and Geographic Performance
+
+This page analyses payment methods, fulfilment methods and state-wise sales performance.
+
+"Payment, Fulfilment and Geographic Performance" (https://1drv.ms/i/c/042DE320C8F32486/IQCf7yYPQg3-SZMsxz638543ATMJkd9DgRYuzJ7HQ7_28aU?e=qya0Tm)
 
 ##6. Key Findings
 
