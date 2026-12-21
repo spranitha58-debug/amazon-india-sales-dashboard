@@ -136,25 +136,29 @@ Page 1: Overall Sales and Profit Performance
 
 This page presents the main business KPIs, including Total Sales, Total Profit, Total Orders, Total Units Sold, Average Order Value and Profit Margin.
 
-"Overall Sales and Profit Performance" (https://1drv.ms/i/c/042DE320C8F32486/IQAc0tb3dGdiRq_071yrVvaIAR_S3JPpCGFFFmF3UV6W5_o?e=Ux2H0g)
+"Overall Sales and Profit Performance" (<img width="963" height="545" alt="Objective-1" src="https://github.com/user-attachments/assets/1294ccc1-9987-4429-b920-a67fa808114a" />
+)
 
 Page 2: Category and Product Performance
 
 This page analyses sales and profit across different product categories and individual products to identify high-performing and low-performing products.
 
-"Category and Product Performance" (https://1drv.ms/i/c/042DE320C8F32486/IQDmAp0KzNoJSq2-4m18v0INAQPr-X-RLYBv62Gyt0REX-o?e=6c7I0P)
+"Category and Product Performance" (<img width="963" height="544" alt="Objective-2" src="https://github.com/user-attachments/assets/d5e41345-fe50-4a63-9ca4-4e9e27a1c939" />
+)
 
 Page 3: Order Status and Revenue Loss
 
 This page provides insights into delivered, shipped, returned and cancelled orders, including return rate and cancellation rate.
 
-"Order Status and Revenue Loss" (https://1drv.ms/i/c/042DE320C8F32486/IQCYdI0ml-c4Q7koYZIkw2xgAUQkSK0imh7JJs-b_HsRKto?e=IXU7UA)
+"Order Status and Revenue Loss" (<img width="959" height="541" alt="Objective-3" src="https://github.com/user-attachments/assets/7b556b9b-f458-417b-bc19-68a4deff09d9" />
+)
 
 Page 4: Payment, Fulfilment and Geographic Performance
 
 This page analyses payment methods, fulfilment methods and state-wise sales performance.
 
-"Payment, Fulfilment and Geographic Performance" (https://1drv.ms/i/c/042DE320C8F32486/IQCf7yYPQg3-SZMsxz638543ATMJkd9DgRYuzJ7HQ7_28aU?e=qya0Tm)
+"Payment, Fulfilment and Geographic Performance" (<img width="963" height="543" alt="Objective-4" src="https://github.com/user-attachments/assets/dbe5dea6-3642-421e-aade-3057a22ffff0" />
+)
 
 ##6. Key Findings
 
