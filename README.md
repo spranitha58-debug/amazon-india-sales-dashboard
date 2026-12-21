@@ -128,7 +128,7 @@ DIVIDE([Cancelled Orders], [Total Orders], 0)
 
 Result: 5.00%
 
-5. Dashboard Preview
+##5. Dashboard Preview
 
 The Power BI dashboard consists of four interactive pages designed to provide a complete overview of Amazon India sales performance.
 
