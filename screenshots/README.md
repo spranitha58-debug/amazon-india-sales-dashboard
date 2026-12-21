@@ -1,1 +1,0 @@
-Dashboard objective screenshots.
